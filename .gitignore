@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+
+# Google API secrets (NEVER push these)
+client_secret.json
+token.json
+
+# Logs and state (можно оставить только локально)
+changes_log.csv
+site_state.json
